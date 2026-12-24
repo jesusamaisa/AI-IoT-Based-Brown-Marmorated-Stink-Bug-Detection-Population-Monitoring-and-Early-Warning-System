@@ -1,0 +1,64 @@
+# Ham veri ve veri setleri (paylaşılmaz)
+/Proje Kokarca Böceği/
+/kokarca-tespit/data/
+/kokarca-tespit/runs/
+/kokarca-tespit/tools/weights/
+/kokarca-tespit/tools/ls-venv/
+/kokarca-tespit/tools/box-venv/
+
+# Raporlar (öğrenci bilgisi ve tamamlanmamış alanlar içerir)
+/Bitirme_Projesi_Raporu/
+/Kapsamli_Rapor/
+/Test_Raporu/
+/Yeni_Raporlar/
+*.docx
+*.pptx
+
+# Gizli bilgiler
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+local.properties
+
+# Python, Node, derleme
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+dist/
+*.log
+*.sqlite*
+.gradle/
+build/
+*.apk
+*.aab
+
+# Editör ve sistem
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Modeller: yalnızca uygulamanın kullandığı ağırlıklar yüklenir
+/kokarca-tespit/models/*.pt
+/kokarca-tespit/models/*.onnx
+!/kokarca-tespit/models/tuzak2_yolo11s.pt
+!/kokarca-tespit/models/agac_yolo11s.pt
+!/kokarca-tespit/models/agac_yolo11n.pt
+!/kokarca-tespit/models/cls_yolo11s.pt
+!/kokarca-tespit/models/yolo11n_all.pt
+/mobil/public/models/
+
+# Araç kalıntıları ve veri setinden türetilen kareler
+/.github/modernize/
+/kokarca-tespit/.claude/
+/kokarca-tespit/yolo11n.pt
+/kokarca-tespit/outputs/logs/
+/kokarca-tespit/outputs/edge_eval/
+/kokarca-tespit/outputs/timelapse/
+/mobil/public/offline/timelapse/
+/kokarca-tespit/tools/python_varsayilan_312.ps1
