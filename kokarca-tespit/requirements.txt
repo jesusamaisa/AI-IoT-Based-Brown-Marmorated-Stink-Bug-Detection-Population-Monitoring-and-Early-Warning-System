@@ -1,0 +1,30 @@
+# Kokarca Dedektörü – test edilen sürümler (Python 3.12, Windows 11, CUDA 11.8)
+# GPU için torch'u önce kurun:  pip install torch==2.4.1 torchvision==0.19.1 --index-url https://download.pytorch.org/whl/cu118
+torch==2.4.1
+torchvision==0.19.1
+ultralytics==8.3.6
+opencv-python==4.13.0.92
+numpy==2.0.2
+pandas==2.3.3
+pillow==10.2.0
+PyYAML==6.0.1
+scipy==1.17.1
+scikit-learn==1.7.2
+scikit-fuzzy==0.5.0
+xgboost==2.1.2
+joblib==1.3.2
+sahi==0.14.2
+onnx==1.17.0
+onnxruntime==1.25.1
+onnxslim==0.1.100
+matplotlib==3.11.2
+seaborn==0.13.2
+folium==0.18.0
+requests==2.32.4
+fastapi==0.111.0
+uvicorn==0.30.1
+python-multipart==0.0.9
+python-docx==1.2.0
+python-pptx==1.0.2
+anthropic==0.50.0
+# Label Studio ayrı sanal ortamda kurulur (tools/label_studio.ps1): label-studio, sentry-sdk<3

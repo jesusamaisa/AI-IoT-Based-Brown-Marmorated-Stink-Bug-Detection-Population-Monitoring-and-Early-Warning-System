@@ -1,0 +1,58 @@
+# Kokarca Tespit Sistemi - merkezi ayarlar
+# Tüm yollar bu dosyanın bulunduğu klasöre görelidir.
+
+raw_root: "../Proje Kokarca Böceği"     # ham veri (salt okunur, dokunulmaz)
+
+raw_sources:
+  trap_night: "Bahçedekiler/Gece"
+  trap_day: "Bahçedekiler/Gündüz"
+  closeup: "Enesden aldığım böcekler"
+  web: ["labellama için hazır görseller", "labellama için hazır görsel 2", "labellama için hazır görsel 3"]
+
+# Tespit sınıfları (sıra = YOLO sınıf numarası)
+classes:
+  - halyomorpha_halys     # kahverengi kokarca (istilacı)
+  - palomena_prasina      # yeşil kokarca (yerli)
+  - nezara_viridula       # güney yeşil kokarcası (benzer tür)
+  - diger_bocek           # sinek, faydalı böcek vb.
+
+class_names_tr:
+  halyomorpha_halys: "Kahverengi kokarca (Halyomorpha halys)"
+  palomena_prasina: "Yeşil kokarca (Palomena prasina)"
+  nezara_viridula: "Güney yeşil kokarcası (Nezara viridula)"
+  diger_bocek: "Diğer böcek"
+  yumurta_kumesi: "Yumurta / yavru kümesi"
+
+# Simüle edilen saha bilgisi (gerçek konum/zaman bilgisi yok -> SİMÜLE etiketiyle raporlanır)
+simulation:
+  seed: 42
+  season_start: "2025-06-01"
+  season_end: "2025-10-15"
+  day_hours: [10, 15]
+  night_hours: [22, 3]
+  # region: harita/pano grubu; pressure: göreli popülasyon yoğunluğu; growth: 2023/2024/2025 istila katsayısı
+  # (Batı Karadeniz'de istila daha yeni -> yıllar içinde hızlı artış; bkz. docs/bilgi_tabani/06_bati_karadeniz.md)
+  traps:
+    - {id: "ORD-01", name: "Ordu Merkez (Altınordu)", lat: 40.9839, lon: 37.8764, elevation: 150, region: "Doğu Karadeniz", pressure: 1.0, growth: [0.80, 0.95, 1.0]}
+    - {id: "ORD-02", name: "Ordu Ünye", lat: 41.1310, lon: 37.2860, elevation: 80, region: "Doğu Karadeniz", pressure: 1.0, growth: [0.80, 0.95, 1.0]}
+    - {id: "GIR-01", name: "Giresun Merkez", lat: 40.9128, lon: 38.3895, elevation: 120, region: "Doğu Karadeniz", pressure: 1.0, growth: [0.80, 0.95, 1.0]}
+    - {id: "SAM-01", name: "Samsun Çarşamba", lat: 41.1990, lon: 36.7200, elevation: 30, region: "Orta Karadeniz", pressure: 1.0, growth: [0.75, 0.90, 1.0]}
+    - {id: "TRB-01", name: "Trabzon Akçaabat", lat: 41.0210, lon: 39.5710, elevation: 250, region: "Doğu Karadeniz", pressure: 1.0, growth: [0.85, 0.95, 1.0]}
+    - {id: "DUZ-01", name: "Düzce Merkez", lat: 40.8438, lon: 31.1565, elevation: 150, region: "Batı Karadeniz", pressure: 0.85, growth: [0.30, 0.60, 1.0]}
+    - {id: "DUZ-02", name: "Düzce Akçakoca", lat: 41.0870, lon: 31.1160, elevation: 60, region: "Batı Karadeniz", pressure: 0.80, growth: [0.25, 0.55, 1.0]}
+    - {id: "DUZ-03", name: "Düzce Kaynaşlı", lat: 40.7760, lon: 31.3100, elevation: 300, region: "Batı Karadeniz", pressure: 0.70, growth: [0.25, 0.50, 1.0]}
+    - {id: "SAK-01", name: "Sakarya Hendek", lat: 40.7990, lon: 30.7470, elevation: 100, region: "Batı Karadeniz", pressure: 1.0, growth: [0.40, 0.70, 1.0]}
+    - {id: "SAK-02", name: "Sakarya Kocaali", lat: 41.0540, lon: 30.8510, elevation: 50, region: "Batı Karadeniz", pressure: 0.90, growth: [0.35, 0.65, 1.0]}
+    - {id: "SAK-03", name: "Sakarya Ferizli", lat: 40.9400, lon: 30.4850, elevation: 40, region: "Batı Karadeniz", pressure: 1.10, growth: [0.40, 0.75, 1.0]}
+
+# Erken uyarı eşikleri (tuzak başına haftalık yeni yakalanan H. halys)
+alert:
+  weekly_new_warn: 10
+  weekly_new_action: 25
+
+training:
+  imgsz: 1024
+  epochs: 40
+  batch: 4
+  workers: 4
+  device: 0
