@@ -1,0 +1,158 @@
+{
+ "thresholds": {
+  "sharp": 8.0,
+  "bright": 30.0,
+  "size": 0.08
+ },
+ "levels": [
+  {
+   "kind": "bulanık",
+   "level": 1.0,
+   "n": 150,
+   "recall": 0.926,
+   "warned": 0.12
+  },
+  {
+   "kind": "bulanık",
+   "level": 2.0,
+   "n": 150,
+   "recall": 0.78,
+   "warned": 0.873
+  },
+  {
+   "kind": "bulanık",
+   "level": 3.0,
+   "n": 150,
+   "recall": 0.604,
+   "warned": 0.993
+  },
+  {
+   "kind": "bulanık",
+   "level": 4.0,
+   "n": 150,
+   "recall": 0.423,
+   "warned": 0.993
+  },
+  {
+   "kind": "bulanık",
+   "level": 6.0,
+   "n": 150,
+   "recall": 0.153,
+   "warned": 1.0
+  },
+  {
+   "kind": "karanlık",
+   "level": 0.1,
+   "n": 150,
+   "recall": 0.684,
+   "warned": 1.0
+  },
+  {
+   "kind": "karanlık",
+   "level": 0.2,
+   "n": 150,
+   "recall": 0.887,
+   "warned": 0.933
+  },
+  {
+   "kind": "karanlık",
+   "level": 0.3,
+   "n": 150,
+   "recall": 0.929,
+   "warned": 0.447
+  },
+  {
+   "kind": "karanlık",
+   "level": 0.5,
+   "n": 150,
+   "recall": 0.952,
+   "warned": 0.087
+  },
+  {
+   "kind": "normal",
+   "level": 0.0,
+   "n": 150,
+   "recall": 0.946,
+   "warned": 0.0
+  },
+  {
+   "kind": "uzak",
+   "level": 0.15,
+   "n": 150,
+   "recall": 0.47,
+   "warned": 0.013
+  },
+  {
+   "kind": "uzak",
+   "level": 0.25,
+   "n": 150,
+   "recall": 0.689,
+   "warned": 0.0
+  },
+  {
+   "kind": "uzak",
+   "level": 0.35,
+   "n": 150,
+   "recall": 0.845,
+   "warned": 0.0
+  },
+  {
+   "kind": "uzak",
+   "level": 0.5,
+   "n": 150,
+   "recall": 0.915,
+   "warned": 0.0
+  },
+  {
+   "kind": "uzak",
+   "level": 0.7,
+   "n": 150,
+   "recall": 0.95,
+   "warned": 0.0
+  }
+ ],
+ "size": [
+  {
+   "from": 0.0,
+   "to": 0.03,
+   "n": 64,
+   "recall": 0.016
+  },
+  {
+   "from": 0.03,
+   "to": 0.05,
+   "n": 88,
+   "recall": 0.375
+  },
+  {
+   "from": 0.05,
+   "to": 0.08,
+   "n": 141,
+   "recall": 0.716
+  },
+  {
+   "from": 0.08,
+   "to": 0.12,
+   "n": 150,
+   "recall": 0.847
+  },
+  {
+   "from": 0.12,
+   "to": 0.2,
+   "n": 212,
+   "recall": 0.92
+  },
+  {
+   "from": 0.2,
+   "to": 1.0,
+   "n": 317,
+   "recall": 0.965
+  }
+ ],
+ "trap": {
+  "n": 131,
+  "warned": 0,
+  "sharp_min": 10.2,
+  "bright_min": 71.3
+ }
+}

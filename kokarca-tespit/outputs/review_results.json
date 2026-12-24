@@ -1,0 +1,180 @@
+{
+  "match_iou": 0.3,
+  "frames": 79,
+  "models": {
+    "rtdetr_l_all": {
+      "all": {
+        "boxes": 524,
+        "AP": 0.571,
+        "precision": 0.268,
+        "recall": 0.908,
+        "true_per_frame": 6.6,
+        "counted_per_frame": 22.5,
+        "count_mae": 15.89
+      },
+      "day": {
+        "boxes": 237,
+        "AP": 0.432,
+        "precision": 0.201,
+        "recall": 0.848,
+        "true_per_frame": 6.1,
+        "counted_per_frame": 25.7,
+        "count_mae": 19.59
+      },
+      "night": {
+        "boxes": 287,
+        "AP": 0.7,
+        "precision": 0.353,
+        "recall": 0.958,
+        "true_per_frame": 7.2,
+        "counted_per_frame": 19.4,
+        "count_mae": 12.28
+      }
+    },
+    "yolo11n_all": {
+      "all": {
+        "boxes": 524,
+        "AP": 0.553,
+        "precision": 0.367,
+        "recall": 0.807,
+        "true_per_frame": 6.6,
+        "counted_per_frame": 14.6,
+        "count_mae": 8.06
+      },
+      "day": {
+        "boxes": 237,
+        "AP": 0.441,
+        "precision": 0.276,
+        "recall": 0.738,
+        "true_per_frame": 6.1,
+        "counted_per_frame": 16.2,
+        "count_mae": 10.15
+      },
+      "night": {
+        "boxes": 287,
+        "AP": 0.633,
+        "precision": 0.477,
+        "recall": 0.864,
+        "true_per_frame": 7.2,
+        "counted_per_frame": 13.0,
+        "count_mae": 6.03
+      }
+    },
+    "yolo11s_all": {
+      "all": {
+        "boxes": 524,
+        "AP": 0.491,
+        "precision": 0.342,
+        "recall": 0.8,
+        "true_per_frame": 6.6,
+        "counted_per_frame": 15.5,
+        "count_mae": 8.89
+      },
+      "day": {
+        "boxes": 237,
+        "AP": 0.355,
+        "precision": 0.262,
+        "recall": 0.768,
+        "true_per_frame": 6.1,
+        "counted_per_frame": 17.8,
+        "count_mae": 11.74
+      },
+      "night": {
+        "boxes": 287,
+        "AP": 0.609,
+        "precision": 0.446,
+        "recall": 0.826,
+        "true_per_frame": 7.2,
+        "counted_per_frame": 13.3,
+        "count_mae": 6.1
+      }
+    },
+    "yolov8n_all": {
+      "all": {
+        "boxes": 524,
+        "AP": 0.503,
+        "precision": 0.363,
+        "recall": 0.84,
+        "true_per_frame": 6.6,
+        "counted_per_frame": 15.3,
+        "count_mae": 8.82
+      },
+      "day": {
+        "boxes": 237,
+        "AP": 0.431,
+        "precision": 0.279,
+        "recall": 0.785,
+        "true_per_frame": 6.1,
+        "counted_per_frame": 17.1,
+        "count_mae": 11.0
+      },
+      "night": {
+        "boxes": 287,
+        "AP": 0.575,
+        "precision": 0.466,
+        "recall": 0.885,
+        "true_per_frame": 7.2,
+        "counted_per_frame": 13.6,
+        "count_mae": 6.7
+      }
+    },
+    "yolov8s_all": {
+      "all": {
+        "boxes": 524,
+        "AP": 0.469,
+        "precision": 0.333,
+        "recall": 0.8,
+        "true_per_frame": 6.6,
+        "counted_per_frame": 15.9,
+        "count_mae": 9.34
+      },
+      "day": {
+        "boxes": 237,
+        "AP": 0.342,
+        "precision": 0.253,
+        "recall": 0.759,
+        "true_per_frame": 6.1,
+        "counted_per_frame": 18.2,
+        "count_mae": 12.15
+      },
+      "night": {
+        "boxes": 287,
+        "AP": 0.58,
+        "precision": 0.437,
+        "recall": 0.833,
+        "true_per_frame": 7.2,
+        "counted_per_frame": 13.7,
+        "count_mae": 6.6
+      }
+    }
+  },
+  "auto_labels": {
+    "all": {
+      "boxes": 524,
+      "AP": 0.23,
+      "precision": 0.305,
+      "recall": 0.76,
+      "true_per_frame": 6.6,
+      "counted_per_frame": 16.5,
+      "count_mae": 9.92
+    },
+    "day": {
+      "boxes": 237,
+      "AP": 0.169,
+      "precision": 0.216,
+      "recall": 0.7,
+      "true_per_frame": 6.1,
+      "counted_per_frame": 19.7,
+      "count_mae": 13.62
+    },
+    "night": {
+      "boxes": 287,
+      "AP": 0.35,
+      "precision": 0.431,
+      "recall": 0.808,
+      "true_per_frame": 7.2,
+      "counted_per_frame": 13.4,
+      "count_mae": 6.33
+    }
+  }
+}

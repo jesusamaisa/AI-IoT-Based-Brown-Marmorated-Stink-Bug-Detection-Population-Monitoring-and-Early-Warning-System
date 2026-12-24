@@ -1,0 +1,15 @@
+{
+  "tam": {
+    "precision": 0.825107296137339,
+    "recall": 0.7977178423236515,
+    "small_object_recall": 0.7985012489592007,
+    "ms_per_image": 28.450000000000003
+  },
+  "sahi": {
+    "precision": 0.6955584303579129,
+    "recall": 0.8366182572614108,
+    "small_object_recall": 0.8642797668609492,
+    "ms_per_image": 276.5
+  },
+  "n_images": 40
+}

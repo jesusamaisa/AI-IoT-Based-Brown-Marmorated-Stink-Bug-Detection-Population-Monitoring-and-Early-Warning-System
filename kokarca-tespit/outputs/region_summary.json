@@ -1,0 +1,62 @@
+{
+  "regions": {
+    "Batı Karadeniz": {
+      "traps": [
+        "DUZ-01",
+        "DUZ-02",
+        "DUZ-03",
+        "SAK-01",
+        "SAK-02",
+        "SAK-03"
+      ],
+      "dd_total_mean": 1455.0,
+      "generations_mean": 2.71,
+      "gen1_date_mean": "11.07",
+      "summer_tmean": 23.2
+    },
+    "Doğu Karadeniz": {
+      "traps": [
+        "GIR-01",
+        "ORD-01",
+        "ORD-02",
+        "TRB-01"
+      ],
+      "dd_total_mean": 1448.0,
+      "generations_mean": 2.69,
+      "gen1_date_mean": "17.07",
+      "summer_tmean": 23.3
+    },
+    "Orta Karadeniz": {
+      "traps": [
+        "SAM-01"
+      ],
+      "dd_total_mean": 1492.0,
+      "generations_mean": 2.77,
+      "gen1_date_mean": "12.07",
+      "summer_tmean": 23.1
+    }
+  },
+  "inat_halys_by_province": {
+    "Bartın": 5,
+    "Kocaeli": 21,
+    "Sakarya": 43,
+    "Zonguldak": 4
+  },
+  "inat_halys_by_year_west": {
+    "2020": 1,
+    "2022": 3,
+    "2023": 5,
+    "2024": 14,
+    "2025": 27,
+    "2026": 23
+  },
+  "inat_total": 122,
+  "gbif_halys_west_by_year": {
+    "2022": 3,
+    "2023": 4,
+    "2024": 10,
+    "2025": 14,
+    "2026": 10
+  },
+  "duzce_inat_halys": 0
+}

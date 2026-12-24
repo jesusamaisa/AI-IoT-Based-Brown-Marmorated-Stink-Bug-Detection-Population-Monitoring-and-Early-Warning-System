@@ -1,0 +1,34 @@
+trap_id,trap_name,region,year,dd_total,generations,emergence_148dd,gen1_date,gen2_date,summer_tmean,summer_rain_mm
+ORD-01,Ordu Merkez (Altınordu),Doğu Karadeniz,2023,1410.1,2.62,06-01,07-27,09-21,22.7,357.0
+ORD-01,Ordu Merkez (Altınordu),Doğu Karadeniz,2024,1569.1,2.92,04-26,07-05,08-23,24.4,247.0
+ORD-01,Ordu Merkez (Altınordu),Doğu Karadeniz,2025,1370.5,2.55,05-23,07-20,09-09,23.2,198.0
+ORD-02,Ordu Ünye,Doğu Karadeniz,2023,1399.7,2.6,06-01,07-26,09-19,22.8,371.0
+ORD-02,Ordu Ünye,Doğu Karadeniz,2024,1567.3,2.92,05-01,07-05,08-22,24.6,248.0
+ORD-02,Ordu Ünye,Doğu Karadeniz,2025,1367.8,2.54,05-25,07-22,09-11,23.0,221.0
+GIR-01,Giresun Merkez,Doğu Karadeniz,2023,1310.7,2.44,05-30,07-29,10-02,22.2,375.0
+GIR-01,Giresun Merkez,Doğu Karadeniz,2024,1392.6,2.59,05-02,07-11,09-05,23.4,285.0
+GIR-01,Giresun Merkez,Doğu Karadeniz,2025,1253.6,2.33,05-22,07-26,10-04,22.1,266.0
+SAM-01,Samsun Çarşamba,Orta Karadeniz,2023,1485.0,2.76,05-14,07-18,09-07,22.8,344.0
+SAM-01,Samsun Çarşamba,Orta Karadeniz,2024,1586.4,2.95,04-22,06-30,08-20,24.1,316.0
+SAM-01,Samsun Çarşamba,Orta Karadeniz,2025,1403.8,2.61,05-08,07-18,09-08,22.5,214.0
+TRB-01,Trabzon Akçaabat,Doğu Karadeniz,2023,1558.4,2.9,05-24,07-20,09-06,23.3,254.0
+TRB-01,Trabzon Akçaabat,Doğu Karadeniz,2024,1639.4,3.05,04-25,07-02,08-20,24.5,262.0
+TRB-01,Trabzon Akçaabat,Doğu Karadeniz,2025,1541.9,2.87,05-09,07-13,08-27,23.8,175.0
+DUZ-01,Düzce Merkez,Batı Karadeniz,2023,1491.7,2.77,05-11,07-15,09-04,22.7,243.0
+DUZ-01,Düzce Merkez,Batı Karadeniz,2024,1623.2,3.02,04-13,06-22,08-13,24.2,95.0
+DUZ-01,Düzce Merkez,Batı Karadeniz,2025,1501.5,2.79,05-04,07-08,08-26,23.3,32.0
+DUZ-02,Düzce Akçakoca,Batı Karadeniz,2023,1324.7,2.46,06-10,07-28,09-28,22.8,302.0
+DUZ-02,Düzce Akçakoca,Batı Karadeniz,2024,1436.8,2.67,05-08,07-09,08-30,24.1,113.0
+DUZ-02,Düzce Akçakoca,Batı Karadeniz,2025,1270.2,2.36,05-30,07-22,09-23,22.8,79.0
+DUZ-03,Düzce Kaynaşlı,Batı Karadeniz,2023,1309.8,2.44,05-25,07-26,09-26,21.9,317.0
+DUZ-03,Düzce Kaynaşlı,Batı Karadeniz,2024,1412.1,2.63,04-21,07-01,08-27,23.3,139.0
+DUZ-03,Düzce Kaynaşlı,Batı Karadeniz,2025,1342.3,2.5,05-15,07-16,09-08,22.5,49.0
+SAK-01,Sakarya Hendek,Batı Karadeniz,2023,1423.9,2.65,05-16,07-18,09-09,22.4,261.0
+SAK-01,Sakarya Hendek,Batı Karadeniz,2024,1603.5,2.98,04-17,06-25,08-15,24.2,126.0
+SAK-01,Sakarya Hendek,Batı Karadeniz,2025,1475.3,2.74,05-09,07-09,08-26,23.3,24.0
+SAK-02,Sakarya Kocaali,Batı Karadeniz,2023,1420.4,2.64,05-29,07-23,09-19,22.7,278.0
+SAK-02,Sakarya Kocaali,Batı Karadeniz,2024,1517.4,2.82,04-19,07-03,08-24,24.1,143.0
+SAK-02,Sakarya Kocaali,Batı Karadeniz,2025,1410.2,2.62,05-19,07-13,09-05,23.2,69.0
+SAK-03,Sakarya Ferizli,Batı Karadeniz,2023,1525.2,2.84,05-16,07-15,09-03,23.0,203.0
+SAK-03,Sakarya Ferizli,Batı Karadeniz,2024,1656.4,3.08,04-16,06-25,08-14,24.5,107.0
+SAK-03,Sakarya Ferizli,Batı Karadeniz,2025,1449.4,2.7,05-07,07-11,09-02,23.0,26.0
