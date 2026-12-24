@@ -1,0 +1,78 @@
+/* ---------------------------------------------------------------- mobil kabuk
+   Masaüstünde (>1000 px) web sürümüyle birebir aynı; dar ekranda üst çubuk + açılır menü. */
+.topbar, .scrim { display: none; }
+.mode-badge { display: inline-block; font-size: .7rem; font-weight: 700; padding: .12rem .5rem; border-radius: 99px; letter-spacing: .02em; }
+.mode-badge.server { background: #2e7d32; color: #fff; }
+.mode-badge.offline { background: #c98a00; color: #fff; }
+
+@media (max-width: 1000px) {
+  .shell { display: block; min-height: 100vh; }
+  .topbar {
+    display: flex; align-items: center; gap: .6rem; position: sticky; top: 0; z-index: 1100;
+    background: #2b2118; color: #efe6da; padding: calc(.55rem + env(safe-area-inset-top, 0px)) .8rem .55rem;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, .25);
+  }
+  .topbar-title { flex: 1; font-size: 1rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .burger { background: none; border: 0; padding: .35rem; display: flex; flex-direction: column; gap: 4px; cursor: pointer; }
+  .burger span { display: block; width: 22px; height: 2px; background: #efe6da; border-radius: 2px; }
+  .side {
+    position: fixed; top: 0; left: 0; bottom: 0; height: 100%; width: min(82vw, 300px); z-index: 1300;
+    transform: translateX(-102%); transition: transform .22s ease; overflow-y: auto;
+    padding-top: calc(1.25rem + env(safe-area-inset-top, 0px)); padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
+  }
+  .drawer-open .side { transform: none; box-shadow: 4px 0 24px rgba(0, 0, 0, .35); }
+  .scrim { position: fixed; inset: 0; background: rgba(0, 0, 0, .45); z-index: 1200; }
+  .drawer-open .scrim { display: block; }
+  .main { padding: 1rem .8rem calc(2rem + env(safe-area-inset-bottom, 0px)); max-width: 100%; overflow-x: hidden; }
+  h1 { font-size: 1.3rem; }
+  .card { padding: .85rem .8rem; }
+  .split { grid-template-columns: minmax(0, 1fr); }
+  /* tablolar kendi içinde kaysın */
+  .card:has(> table.t), .card:has(> div > table.t) { overflow-x: auto; }
+  table.t { min-width: 100%; }
+  .leaflet-container { height: 60vh !important; min-height: 320px; }
+  img, svg, canvas { max-width: 100%; }
+  .recharts-responsive-container { max-width: 100%; }
+  input[type=range] { min-width: 0; }
+  .chk { flex-wrap: wrap; }
+}
+
+@media (max-width: 520px) {
+  .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .stat .v { font-size: 1.4rem; }
+  .msg { max-width: 92%; }
+}
+
+/* cihaz kamerası / galeri düğmeleri */
+.capture { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.capture .btn { padding: .9rem .6rem; font-size: 1rem; }
+.offline-note { font-size: .8rem; color: var(--muted); background: #fbf4e6; border: 1px dashed #d9c39a; border-radius: 8px; padding: .45rem .6rem; }
+
+/* sayı kartları telefonda da iki sütun */
+@media (max-width: 1000px) {
+  .grid.g2:has(> .stat) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid.g4:has(> .stat) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* ---------------- 1.3.0: alt menü, tanıtım, çekip yenile ---------------- */
+.bottomnav { display: none; }
+.pull { display: grid; place-items: end center; color: var(--muted); font-size: .85rem; padding-bottom: .5rem; overflow: hidden; }
+.intro { position: fixed; inset: 0; z-index: 1600; background: var(--bg); color: var(--ink); display: flex; flex-direction: column; gap: 1.4rem;
+  padding: calc(1rem + env(safe-area-inset-top, 0px)) 1.6rem calc(1.6rem + env(safe-area-inset-bottom, 0px)); }
+.intro .skip { align-self: flex-end; background: none; border: 0; font: inherit; color: var(--muted); padding: .6rem; }
+.intro .slide { flex: 1; display: flex; flex-direction: column; justify-content: center; }
+.intro .slide span { font-size: 4rem; line-height: 1.2; } .intro .slide h1 { font-size: 1.7rem; margin: 1rem 0 .5rem; } .intro .slide p { margin: 0; font-size: 1.05rem; max-width: 34ch; }
+.intro .dots { display: flex; gap: .4rem; } .intro .dots i { width: 8px; height: 8px; border-radius: 50%; background: var(--line); } .intro .dots i.on { background: var(--brand); width: 22px; border-radius: 4px; }
+.intro .btn { padding: .85rem; font-size: 1.05rem; }
+@media (max-width: 1000px) {
+  .bottomnav { position: fixed; left: 0; right: 0; bottom: 0; z-index: 1050; display: grid; grid-template-columns: repeat(5, 1fr); background: var(--panel); border-top: 1px solid var(--line); padding-bottom: env(safe-area-inset-bottom, 0px); }
+  .bottomnav > * { display: flex; flex-direction: column; align-items: center; gap: .1rem; padding: .45rem 0 .5rem; font: inherit; font-size: .72rem; color: var(--muted) !important; text-decoration: none; background: none; border: 0; cursor: pointer; }
+  .bottomnav span { font-size: 1.25rem; line-height: 1.2; filter: grayscale(1); opacity: .75; }
+  .bottomnav .active { color: var(--brand) !important; font-weight: 700; } .bottomnav .active span { filter: none; opacity: 1; }
+  .main { padding-bottom: calc(5.2rem + env(safe-area-inset-bottom, 0px)); }
+  .toast { bottom: calc(4.8rem + env(safe-area-inset-bottom, 0px)); width: max-content; }
+  .btn { min-height: 2.6rem; } .btn.sm { min-height: 2.2rem; } .side a { padding: .6rem .7rem; }
+  .log li { grid-template-columns: minmax(0, 1fr) auto; } .log time { grid-column: 1 / -1; margin-bottom: -.4rem; }
+}
+/* üç kısa sayı telefonda yan yana kalsın */
+@media (max-width: 1000px) { .g3:has(> .stat) { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .5rem; } .g3 > .stat { padding: .7rem; } }
