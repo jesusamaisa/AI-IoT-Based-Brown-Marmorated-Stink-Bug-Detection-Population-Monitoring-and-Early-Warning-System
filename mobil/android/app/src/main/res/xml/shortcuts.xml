@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="tespit" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/kisayol_tespit" android:shortcutLongLabel="@string/kisayol_tespit_uzun">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kokarca.dedektor"
+            android:targetClass="com.kokarca.dedektor.MainActivity" android:data="kokarca://ac/tespit" />
+    </shortcut>
+    <shortcut android:shortcutId="agac_tara" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/kisayol_agac_tara" android:shortcutLongLabel="@string/kisayol_agac_tara_uzun">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kokarca.dedektor"
+            android:targetClass="com.kokarca.dedektor.MainActivity" android:data="kokarca://ac/agac-tara" />
+    </shortcut>
+    <shortcut android:shortcutId="gunluk" android:enabled="true" android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/kisayol_gunluk" android:shortcutLongLabel="@string/kisayol_gunluk_uzun">
+        <intent android:action="android.intent.action.VIEW" android:targetPackage="com.kokarca.dedektor"
+            android:targetClass="com.kokarca.dedektor.MainActivity" android:data="kokarca://ac/gunluk" />
+    </shortcut>
+</shortcuts>
