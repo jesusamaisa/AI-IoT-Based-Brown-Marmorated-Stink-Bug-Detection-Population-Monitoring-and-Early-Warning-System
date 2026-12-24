@@ -1,0 +1,137 @@
+{
+ "not": "Süreler bilgisayar işlemcisindedir (ms, ortanca) ve bilgisayar boştayken ölçüldü (24.12.2026); doğruluk değerleri 25.12.2026 çalıştırmasındandır.",
+ "boyut": {
+  "320": {
+   "esik": 0.25,
+   "dogrulama_f1": 0.908,
+   "test": {
+    "photos": 392,
+    "boxes": 408,
+    "recall_any": 0.929,
+    "recall_species": 0.784,
+    "precision_any": 0.952,
+    "kokarca_recall": 0.897,
+    "kokarca_precision": 0.869
+   },
+   "bos_yanlis_alarm": [
+    4,
+    95
+   ],
+   "tur": {
+    "sure": 0.7,
+    "tur_soylenen": 294,
+    "dogruluk": 0.908,
+    "belirsiz": 85,
+    "belirsizlerin_yanlis_orani": 0.376
+   },
+   "tur_hepsi": {
+    "sure": 0.25,
+    "tur_soylenen": 379,
+    "dogruluk": 0.844,
+    "belirsiz": 0,
+    "belirsizlerin_yanlis_orani": 0.0
+   },
+   "uzak": {
+    "0.5": {
+     "recall_any": 0.794,
+     "precision_any": 0.92
+    },
+    "0.25": {
+     "recall_any": 0.473,
+     "precision_any": 0.808
+    }
+   },
+   "MB": 10.5,
+   "ms_1": 20.4,
+   "ms_4": 11.3
+  },
+  "416": {
+   "esik": 0.3,
+   "dogrulama_f1": 0.937,
+   "test": {
+    "photos": 392,
+    "boxes": 408,
+    "recall_any": 0.931,
+    "recall_species": 0.806,
+    "precision_any": 0.943,
+    "kokarca_recall": 0.89,
+    "kokarca_precision": 0.868
+   },
+   "bos_yanlis_alarm": [
+    2,
+    95
+   ],
+   "tur": {
+    "sure": 0.75,
+    "tur_soylenen": 279,
+    "dogruluk": 0.946,
+    "belirsiz": 101,
+    "belirsizlerin_yanlis_orani": 0.356
+   },
+   "tur_hepsi": {
+    "sure": 0.3,
+    "tur_soylenen": 380,
+    "dogruluk": 0.866,
+    "belirsiz": 0,
+    "belirsizlerin_yanlis_orani": 0.0
+   },
+   "uzak": {
+    "0.5": {
+     "recall_any": 0.841,
+     "precision_any": 0.935
+    },
+    "0.25": {
+     "recall_any": 0.591,
+     "precision_any": 0.927
+    }
+   },
+   "MB": 10.5,
+   "ms_1": 33.3,
+   "ms_4": 16.3
+  },
+  "640": {
+   "esik": 0.35,
+   "dogrulama_f1": 0.943,
+   "test": {
+    "photos": 392,
+    "boxes": 408,
+    "recall_any": 0.944,
+    "recall_species": 0.831,
+    "precision_any": 0.939,
+    "kokarca_recall": 0.897,
+    "kokarca_precision": 0.875
+   },
+   "bos_yanlis_alarm": [
+    2,
+    95
+   ],
+   "tur": {
+    "sure": 0.75,
+    "tur_soylenen": 292,
+    "dogruluk": 0.955,
+    "belirsiz": 93,
+    "belirsizlerin_yanlis_orani": 0.355
+   },
+   "tur_hepsi": {
+    "sure": 0.35,
+    "tur_soylenen": 385,
+    "dogruluk": 0.881,
+    "belirsiz": 0,
+    "belirsizlerin_yanlis_orani": 0.0
+   },
+   "uzak": {
+    "0.5": {
+     "recall_any": 0.909,
+     "precision_any": 0.961
+    },
+    "0.25": {
+     "recall_any": 0.728,
+     "precision_any": 0.949
+    }
+   },
+   "MB": 10.6,
+   "ms_1": 82.7,
+   "ms_4": 37.8
+  }
+ }
+}

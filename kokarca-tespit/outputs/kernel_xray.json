@@ -1,0 +1,120 @@
+{
+  "source": "doi:10.17632/3wvvr7rz57.1 (CC BY 4.0)",
+  "kernels": 18,
+  "slices": 720,
+  "method": "ResNet18 öznitelikleri + lojistik regresyon, fındık bazında dışarıda bırakma",
+  "kernel_accuracy": 0.667,
+  "kernel_correct": 12,
+  "slice_accuracy": 0.699,
+  "per_kernel": [
+    {
+      "kernel": "Damaged/C1",
+      "damaged": 1,
+      "p_mean": 0.074,
+      "slice_acc": 0.0
+    },
+    {
+      "kernel": "Damaged/C2",
+      "damaged": 1,
+      "p_mean": 0.355,
+      "slice_acc": 0.325
+    },
+    {
+      "kernel": "Damaged/C3",
+      "damaged": 1,
+      "p_mean": 0.989,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Damaged/C4",
+      "damaged": 1,
+      "p_mean": 0.702,
+      "slice_acc": 0.7
+    },
+    {
+      "kernel": "Damaged/C5",
+      "damaged": 1,
+      "p_mean": 0.436,
+      "slice_acc": 0.375
+    },
+    {
+      "kernel": "Damaged/C6",
+      "damaged": 1,
+      "p_mean": 0.99,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Damaged/C7",
+      "damaged": 1,
+      "p_mean": 0.996,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Damaged/S10cim",
+      "damaged": 1,
+      "p_mean": 0.108,
+      "slice_acc": 0.0
+    },
+    {
+      "kernel": "Healthy/S1",
+      "damaged": 0,
+      "p_mean": 0.159,
+      "slice_acc": 0.925
+    },
+    {
+      "kernel": "Healthy/S11",
+      "damaged": 0,
+      "p_mean": 0.164,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Healthy/S2",
+      "damaged": 0,
+      "p_mean": 0.633,
+      "slice_acc": 0.45
+    },
+    {
+      "kernel": "Healthy/S3",
+      "damaged": 0,
+      "p_mean": 0.088,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Healthy/S4",
+      "damaged": 0,
+      "p_mean": 0.17,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Healthy/S5",
+      "damaged": 0,
+      "p_mean": 0.108,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Healthy/S6",
+      "damaged": 0,
+      "p_mean": 0.754,
+      "slice_acc": 0.125
+    },
+    {
+      "kernel": "Healthy/S7",
+      "damaged": 0,
+      "p_mean": 0.372,
+      "slice_acc": 0.675
+    },
+    {
+      "kernel": "Healthy/S8",
+      "damaged": 0,
+      "p_mean": 0.142,
+      "slice_acc": 1.0
+    },
+    {
+      "kernel": "Healthy/S9",
+      "damaged": 0,
+      "p_mean": 0.047,
+      "slice_acc": 1.0
+    }
+  ],
+  "note": "Yalnızca 18 fındık içi: sonuç bir ön denemedir, genellenemez. Görüntüler laboratuvar röntgenidir."
+}

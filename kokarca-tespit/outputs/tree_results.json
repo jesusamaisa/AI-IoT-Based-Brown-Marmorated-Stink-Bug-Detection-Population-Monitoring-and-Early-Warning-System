@@ -1,0 +1,272 @@
+{
+  "conf": 0.45,
+  "note": "Kutular GroundingDINO ile üretildi ve örnekleme ile gözden geçirildi; tür adı iNaturalist'ten.",
+  "models": {
+    "agac_yolo11s": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.929,
+      "recall_species": 0.846,
+      "precision_any": 0.943,
+      "kokarca_recall": 0.912,
+      "kokarca_precision": 0.899,
+      "per_class": {
+        "halyomorpha_halys": {
+          "n": 84,
+          "recall_any": 0.929,
+          "recall_species": 0.833
+        },
+        "palomena_prasina": {
+          "n": 76,
+          "recall_any": 0.961,
+          "recall_species": 0.882
+        },
+        "nezara_viridula": {
+          "n": 113,
+          "recall_any": 0.938,
+          "recall_species": 0.85
+        },
+        "diger_bocek": {
+          "n": 57,
+          "recall_any": 0.825,
+          "recall_species": 0.667
+        },
+        "yumurta_kumesi": {
+          "n": 78,
+          "recall_any": 0.962,
+          "recall_species": 0.949
+        }
+      },
+      "empty_photos": 95,
+      "empty_with_false_alarm": 2,
+      "mAP50": 0.869,
+      "mAP50_95": 0.738
+    },
+    "agac_yolo11n": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.907,
+      "recall_species": 0.806,
+      "precision_any": 0.934,
+      "kokarca_recall": 0.872,
+      "kokarca_precision": 0.875,
+      "per_class": {
+        "halyomorpha_halys": {
+          "n": 84,
+          "recall_any": 0.905,
+          "recall_species": 0.833
+        },
+        "palomena_prasina": {
+          "n": 76,
+          "recall_any": 0.895,
+          "recall_species": 0.855
+        },
+        "nezara_viridula": {
+          "n": 113,
+          "recall_any": 0.947,
+          "recall_species": 0.814
+        },
+        "diger_bocek": {
+          "n": 57,
+          "recall_any": 0.807,
+          "recall_species": 0.509
+        },
+        "yumurta_kumesi": {
+          "n": 78,
+          "recall_any": 0.936,
+          "recall_species": 0.936
+        }
+      },
+      "empty_photos": 95,
+      "empty_with_false_alarm": 1
+    },
+    "yolo11s_all": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.037,
+      "recall_species": 0.01,
+      "precision_any": 0.003,
+      "kokarca_recall": 0.044,
+      "kokarca_precision": 0.007,
+      "per_class": {
+        "halyomorpha_halys": {
+          "n": 84,
+          "recall_any": 0.048,
+          "recall_species": 0.048
+        },
+        "palomena_prasina": {
+          "n": 76,
+          "recall_any": 0.105,
+          "recall_species": 0.0
+        },
+        "nezara_viridula": {
+          "n": 113,
+          "recall_any": 0.0,
+          "recall_species": 0.0
+        },
+        "diger_bocek": {
+          "n": 57,
+          "recall_any": 0.053,
+          "recall_species": 0.0
+        },
+        "yumurta_kumesi": {
+          "n": 78,
+          "recall_any": 0.0,
+          "recall_species": 0.0
+        }
+      },
+      "empty_photos": 95,
+      "empty_with_false_alarm": 65
+    }
+  },
+  "by_conf": {
+    "0.2": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.963,
+      "recall_species": 0.863,
+      "precision_any": 0.845,
+      "kokarca_recall": 0.934,
+      "kokarca_precision": 0.799
+    },
+    "0.3": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.956,
+      "recall_species": 0.86,
+      "precision_any": 0.874,
+      "kokarca_recall": 0.927,
+      "kokarca_precision": 0.832
+    },
+    "0.35": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.953,
+      "recall_species": 0.858,
+      "precision_any": 0.898,
+      "kokarca_recall": 0.927,
+      "kokarca_precision": 0.852
+    },
+    "0.4": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.941,
+      "recall_species": 0.853,
+      "precision_any": 0.91,
+      "kokarca_recall": 0.919,
+      "kokarca_precision": 0.869
+    },
+    "0.45": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.929,
+      "recall_species": 0.846,
+      "precision_any": 0.943,
+      "kokarca_recall": 0.912,
+      "kokarca_precision": 0.899
+    },
+    "0.5": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.912,
+      "recall_species": 0.833,
+      "precision_any": 0.951,
+      "kokarca_recall": 0.89,
+      "kokarca_precision": 0.91
+    },
+    "0.6": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.875,
+      "recall_species": 0.806,
+      "precision_any": 0.973,
+      "kokarca_recall": 0.85,
+      "kokarca_precision": 0.932
+    }
+  },
+  "val_by_conf": {
+    "0.2": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.961,
+      "recall_species": 0.885,
+      "precision_any": 0.881,
+      "kokarca_recall": 0.936,
+      "kokarca_precision": 0.853
+    },
+    "0.3": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.953,
+      "recall_species": 0.877,
+      "precision_any": 0.896,
+      "kokarca_recall": 0.932,
+      "kokarca_precision": 0.866
+    },
+    "0.35": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.951,
+      "recall_species": 0.875,
+      "precision_any": 0.909,
+      "kokarca_recall": 0.932,
+      "kokarca_precision": 0.882
+    },
+    "0.4": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.951,
+      "recall_species": 0.875,
+      "precision_any": 0.926,
+      "kokarca_recall": 0.932,
+      "kokarca_precision": 0.899
+    },
+    "0.45": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.941,
+      "recall_species": 0.865,
+      "precision_any": 0.941,
+      "kokarca_recall": 0.924,
+      "kokarca_precision": 0.924
+    },
+    "0.5": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.924,
+      "recall_species": 0.86,
+      "precision_any": 0.962,
+      "kokarca_recall": 0.916,
+      "kokarca_precision": 0.958
+    },
+    "0.6": {
+      "photos": 394,
+      "boxes": 408,
+      "recall_any": 0.875,
+      "recall_species": 0.833,
+      "precision_any": 0.983,
+      "kokarca_recall": 0.871,
+      "kokarca_precision": 0.977
+    }
+  },
+  "shrink": {
+    "0.5": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.858,
+      "recall_species": 0.757,
+      "precision_any": 0.949,
+      "kokarca_recall": 0.821,
+      "kokarca_precision": 0.892
+    },
+    "0.25": {
+      "photos": 392,
+      "boxes": 408,
+      "recall_any": 0.654,
+      "recall_species": 0.566,
+      "precision_any": 0.954,
+      "kokarca_recall": 0.586,
+      "kokarca_precision": 0.909
+    }
+  }
+}

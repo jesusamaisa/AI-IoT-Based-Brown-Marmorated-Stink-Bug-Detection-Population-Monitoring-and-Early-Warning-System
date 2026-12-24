@@ -1,0 +1,132 @@
+{
+ "truth": {
+  "A1": 8,
+  "A2": 11,
+  "A3": 0,
+  "B1": 10,
+  "B2": 8,
+  "B3": 12
+ },
+ "methods": {
+  "Karelerdeki tespitlerin toplamı": {
+   "counts": {
+    "A1": 200,
+    "A2": 305,
+    "A3": 0,
+    "B1": 224,
+    "B2": 189,
+    "B3": 310
+   },
+   "abs_error": 1179,
+   "mae": 196.5
+  },
+  "ByteTrack (varsayılan)": {
+   "counts": {
+    "A1": 12,
+    "A2": 20,
+    "A3": 0,
+    "B1": 15,
+    "B2": 13,
+    "B3": 21
+   },
+   "abs_error": 32,
+   "mae": 5.33
+  },
+  "ByteTrack (uzun bellek)": {
+   "counts": {
+    "A1": 12,
+    "A2": 20,
+    "A3": 0,
+    "B1": 15,
+    "B2": 13,
+    "B3": 21
+   },
+   "abs_error": 32,
+   "mae": 5.33
+  },
+  "BoT-SORT (varsayılan)": {
+   "counts": {
+    "A1": 15,
+    "A2": 21,
+    "A3": 0,
+    "B1": 18,
+    "B2": 14,
+    "B3": 22
+   },
+   "abs_error": 41,
+   "mae": 6.83
+  },
+  "BoT-SORT (uzun bellek)": {
+   "counts": {
+    "A1": 15,
+    "A2": 21,
+    "A3": 0,
+    "B1": 18,
+    "B2": 13,
+    "B3": 21
+   },
+   "abs_error": 39,
+   "mae": 6.5
+  },
+  "Yöntemimiz, hareket telafisi kapalı": {
+   "counts": {
+    "A1": 5,
+    "A2": 7,
+    "A3": 0,
+    "B1": 6,
+    "B2": 7,
+    "B3": 7
+   },
+   "abs_error": 17,
+   "mae": 2.83
+  },
+  "Yöntemimiz, uzun bellek kapalı": {
+   "counts": {
+    "A1": 11,
+    "A2": 17,
+    "A3": 0,
+    "B1": 17,
+    "B2": 13,
+    "B3": 18
+   },
+   "abs_error": 27,
+   "mae": 4.5
+  },
+  "Yöntemimiz, en az 3 kare kuralı kapalı": {
+   "counts": {
+    "A1": 7,
+    "A2": 11,
+    "A3": 0,
+    "B1": 10,
+    "B2": 8,
+    "B3": 10
+   },
+   "abs_error": 3,
+   "mae": 0.5
+  },
+  "Yöntemimiz, kenar kuralı kapalı": {
+   "counts": {
+    "A1": 8,
+    "A2": 12,
+    "A3": 0,
+    "B1": 10,
+    "B2": 8,
+    "B3": 11
+   },
+   "abs_error": 2,
+   "mae": 0.33
+  },
+  "Yöntemimiz (tam)": {
+   "counts": {
+    "A1": 8,
+    "A2": 11,
+    "A3": 0,
+    "B1": 10,
+    "B2": 8,
+    "B3": 10
+   },
+   "abs_error": 2,
+   "mae": 0.33
+  }
+ }
+}

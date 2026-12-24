@@ -1,0 +1,11 @@
+{
+  "images": 693,
+  "trap_boxes": 34320,
+  "per_class": {
+    "diger_bocek": 24937,
+    "halyomorpha_halys": 9522,
+    "palomena_prasina": 13
+  },
+  "median_halys_box_px": 105.0,
+  "median_other_box_px": 25.0
+}
