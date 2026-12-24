@@ -139,8 +139,6 @@ with `python -m kokarca.download all`. Only a few reduced trap images are includ
 - Furkan ALABAŞ
 - Muhammed İsa ERKAN
 
-An AI tool (Claude, by Anthropic) was used for writing code, reviewing labels and preparing documents.
-
 ## Sources and licences
 
 - The detection models were trained with [Ultralytics YOLO](https://github.com/ultralytics/ultralytics) (AGPL-3.0).
