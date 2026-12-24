@@ -1,0 +1,10 @@
+{
+  "name": "agac_yolo11s",
+  "weights": "yolo11s.pt",
+  "data": "tree",
+  "epochs": 60,
+  "imgsz": 640,
+  "batch": 16,
+  "train_minutes": 69.2,
+  "kind": "YOLO"
+}

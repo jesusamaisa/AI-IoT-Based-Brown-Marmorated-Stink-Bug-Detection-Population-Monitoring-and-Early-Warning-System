@@ -1,0 +1,1 @@
+{"name": "cls_yolo11s", "weights": "yolo11s-cls.pt", "imgsz": 320, "epochs": 30, "kind": "classify"}
