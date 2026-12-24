@@ -1,0 +1,33 @@
+{
+  "appId": "com.kokarca.dedektor",
+  "appName": "Kokarca Dedektörü",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#2b2118",
+      "showSpinner": false
+    },
+    "StatusBar": {
+      "backgroundColor": "#2b2118",
+      "style": "DARK",
+      "overlaysWebView": false
+    },
+    "BackgroundRunner": {
+      "label": "com.kokarca.dedektor.risk",
+      "src": "runners/risk.js",
+      "event": "riskKontrol",
+      "repeat": true,
+      "interval": 360,
+      "autoStart": true
+    }
+  }
+}
