@@ -1,0 +1,10 @@
+{
+  "name": "yolov8n_all",
+  "weights": "yolov8n.pt",
+  "data": "all",
+  "epochs": 40,
+  "imgsz": 1024,
+  "batch": 4,
+  "train_minutes": 12.4,
+  "kind": "YOLO"
+}

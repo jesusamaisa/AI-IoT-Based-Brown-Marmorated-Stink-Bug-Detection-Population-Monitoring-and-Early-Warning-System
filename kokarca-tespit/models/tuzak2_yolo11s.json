@@ -1,0 +1,15 @@
+{
+  "name": "tuzak2_yolo11s",
+  "weights": "yolo11s.pt",
+  "data": "trap_v2",
+  "epochs": 40,
+  "epochs_done": 37,
+  "best_epoch": 36,
+  "imgsz": 1024,
+  "batch": 4,
+  "train_minutes": 17.3,
+  "kind": "YOLO",
+  "run": "tuzak2_tur1",
+  "note": "E\u011fitim 40 epoch'un 37'sinde durduruldu; en iyi epoch'un a\u011f\u0131rl\u0131\u011f\u0131 kullan\u0131ld\u0131.",
+  "conf": 0.2
+}

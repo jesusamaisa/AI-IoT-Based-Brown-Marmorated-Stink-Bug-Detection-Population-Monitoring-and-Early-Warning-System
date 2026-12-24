@@ -1,0 +1,10 @@
+{
+  "name": "yolo11s_all",
+  "weights": "yolo11s.pt",
+  "data": "all",
+  "epochs": 40,
+  "imgsz": 1024,
+  "batch": 4,
+  "train_minutes": 16.4,
+  "kind": "YOLO"
+}

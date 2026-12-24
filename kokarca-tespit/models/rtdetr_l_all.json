@@ -1,0 +1,10 @@
+{
+  "name": "rtdetr_l_all",
+  "weights": "rtdetr-l.pt",
+  "data": "all",
+  "epochs": 25,
+  "imgsz": 1024,
+  "batch": 2,
+  "train_minutes": 39.1,
+  "kind": "RTDETR"
+}
