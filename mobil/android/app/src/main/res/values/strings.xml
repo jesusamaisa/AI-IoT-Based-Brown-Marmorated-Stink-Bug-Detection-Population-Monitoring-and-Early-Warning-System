@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Kokarca Dedektörü</string>
+    <string name="title_activity_main">Kokarca Dedektörü</string>
+    <string name="package_name">com.kokarca.dedektor</string>
+    <string name="custom_url_scheme">com.kokarca.dedektor</string>
+    <string name="kisayol_tespit">Fotoğrafta say</string>
+    <string name="kisayol_tespit_uzun">Tuzak fotoğrafındaki kokarcaları say</string>
+    <string name="kisayol_agac_tara">Ağaç tara</string>
+    <string name="kisayol_agac_tara_uzun">Dal videosundan ağaç tara</string>
+    <string name="kisayol_gunluk">Günlüğe yaz</string>
+    <string name="kisayol_gunluk_uzun">Tuzak sayısını günlüğe yaz</string>
+</resources>
