@@ -136,7 +136,6 @@ with `python -m kokarca.download all`. Only a few reduced trap images are includ
 
 ## Authors
 
-- Furkan ALABAŞ
 - Muhammed İsa ERKAN
 
 ## Sources and licences
